@@ -1,0 +1,20 @@
+.sectionTwo {
+  display: flex;
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+}
+
+.textContainer {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.imageContainer {
+  flex: 1;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
